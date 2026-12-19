@@ -1,0 +1,7 @@
+{
+ "name": "patescibacteria-trna-homing-arrays",
+ "notes": "Jared Wilder 2026-12-19 session b1b8ca3d: independent preregistered test of conjecture genome-gazing/242. 6,241 NCBI-annotated Patescibacteriota genomes, 150 GTTC[CT]AA[ACT].TCG x3 arrays: tRNA-adjacent +0.281 [0.211,0.351] vs random, SUPPORTED vs 0.2; reversed motif 5 arrays, 0 adjacent; 1,000-genome first pass 24 arrays NOT_TESTABLE_YET. All signed by OracleHope.",
+ "files": 0,
+ "total_bytes": 0,
+ "inputs": []
+}
