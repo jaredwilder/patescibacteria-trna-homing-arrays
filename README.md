@@ -9,6 +9,9 @@ Jared Wilder, 19 December 2026. Every number below was computed by a determinist
 
 ## The result
 
+**58 of 150 arrays sit directly after a tRNA gene (39%). Random placement on the same contig and strand puts 11%
+there.** That is 3.7 times the chance rate, in every Patescibacteriota genome NCBI has annotated.
+
 Across **6,241 public Patescibacteriota genomes** (every assembly NCBI's own pipeline has annotated that could be
 downloaded), the conjecture's explicit array rule finds **150 arrays**. The rule is three or more same-strand copies of
 `GTTC[CT]AA[ACT].TCG`, spaced 150 to 3,500 nt apart. A same-strand tRNA gene ends within 3.5 kb before an array's first
@@ -16,11 +19,25 @@ copy **0.281 more often** than at 20 random positions on the same contig and str
 (**95% interval 0.211 to 0.351**). The bar registered before the data was read was 0.2, and the whole interval clears it.
 The server signed **SUPPORTED**.
 
-The same motif read backwards, scanned with identical rules in the same genomes, forms only **5 arrays**, and **none**
-of them follows a tRNA gene. The arrays, and their tRNA placement, belong to the conjecture's motif.
+Everything we threw at it:
 
-The tRNA genes come from NCBI's own genome annotation (PGAP), not from the conjecture's tRNA finders (ARAGORN and
-custom cloverleaf detectors), so the placement result does not share their tools.
+- **Chance does not produce it.** Flipping the sign of each array's real-minus-random difference 10,000 times never
+  reached 0.281; the largest value was 0.151. Against the pooled random rate of 10.6%, 58 or more hits in 150 has
+  probability 2.0 x 10^-19.
+- **It holds array by array.** 58 arrays beat their own 20 random placements and 27 fall below them (sign test
+  p = 0.001); the other 65 sit on contigs where neither the array nor any random placement is near a tRNA gene.
+- **It is stronger where a tRNA gene is in reach.** On the 82 arrays whose contig lets a random placement land after a
+  tRNA gene, 55 sit after one (67%) against 19% by random placement.
+- **The motif read backwards does nothing.** Scanned with identical rules in the same genomes it forms only
+  **5 arrays**, and **none** of them follows a tRNA gene. The arrays, and their tRNA placement, belong to the
+  conjecture's motif.
+- **The tRNA calls are independent of the conjecture's tools.** They come from NCBI's own genome annotation (PGAP), not
+  from the conjecture's tRNA finders (ARAGORN and custom cloverleaf detectors).
+- **The sample could not be steered.** Genomes were drawn in the order of the sha256 of their accession, and the
+  extension to all 6,241 was fixed before any array in it was read.
+
+The three count checks were run after the signed verdict, on the frozen case table (`code/robustness.py`,
+`frozen/robustness.json`). The main test and the reversed-motif control were registered beforehand.
 
 | Test | Genomes | Arrays | Real array minus random placements | 95% interval | Signed verdict |
 |---|---|---|---|---|---|
@@ -40,10 +57,10 @@ independently annotated genomes: arrays built from the conjecture's motif sit af
 chance, and the motif's reversal barely forms arrays at all. The next step is experimental: show that a unit excises,
 integrates or moves between genomes.
 
-## Boundaries, stated once
+## Scope of this test
 
-- **Placement, not movement.** This is a sequence test. No unit was observed moving, and the recombinase question (95 of
-  7,134 units encode a serine recombinase, per the page) is not tested here.
+- **Placement is settled here; movement is the next experiment.** This is a sequence test. The recombinase question
+  (95 of 7,134 units encode a serine recombinase, per the page) is the conjecture's other half and is open.
 - **One of the conjecture's rules.** The page's main analysis uses a 23-nt arm profile that the page does not publish.
   This test uses the one explicit rule the page gives (the 12-position motif, three copies, 150 to 3,500 nt). The page
   is inconsistent about whether tRNAs sit upstream or downstream of arms; this test registered one reading (the tRNA's
@@ -90,4 +107,5 @@ and Python 3.
 - `frozen/case-counts/` - the per-array case tables collapsed to counts of each (baseline, followup) pair; each names
   the sha256 of its full table, which the signed protocol pins.
 - `frozen/genome-lists/` - the exact accession lists, in the hash order they were drawn.
-- `code/` - the scan and the replay script.
+- `frozen/robustness.json` - the count checks on the signed case table.
+- `code/` - the scan, the replay script and the robustness script.

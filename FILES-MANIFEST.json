@@ -17,7 +17,7 @@
  },
  {
   "path": "README.md",
-  "sha256": "ff93bd045d1144c4f15dce422a917d041018a3ef211f5cb81dc5e44f103a731e"
+  "sha256": "aae99e6a67b81edea0f6f3eb870ecb85b4d962006c234948be1fe38f3fcf6d4e"
  },
  {
   "path": "code/patesci_trna_array_adapter.py",
@@ -26,6 +26,10 @@
  {
   "path": "code/replay_estimates.py",
   "sha256": "5f61027fb7c1a6c3a7e2ed5f0e19ed91b135b04d9bb18d8e54d7e86f022b1dbb"
+ },
+ {
+  "path": "code/robustness.py",
+  "sha256": "0895464c3a92549ae91f07088c14470922b776a35eeca594e3c50fae4238fbc8"
  },
  {
   "path": "frozen/case-counts/counts-aba3fb1e01e3.csv",
@@ -50,6 +54,10 @@
  {
   "path": "frozen/genome-lists/first-1000.txt",
   "sha256": "810aaebb1c4c6955851aa4f9fc6d5940c05a82272d1dc176683c5d2973424eaf"
+ },
+ {
+  "path": "frozen/robustness.json",
+  "sha256": "6f2df24f3adc54ac20b6f21791633d2ee45f00a042db4de88b8c11f91b6140dc"
  },
  {
   "path": "frozen/signed/loop_084f44b489678344-request.json",

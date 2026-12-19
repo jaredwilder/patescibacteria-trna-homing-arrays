@@ -1,0 +1,28 @@
+{
+ "source": "frozen/case-counts/counts-f1ff86b90d01.csv",
+ "arrays": 150,
+ "arrays_after_trna": 58,
+ "share_after_trna": 0.3867,
+ "random_placement_share": 0.1057,
+ "fold_over_random": 3.66,
+ "mean_difference": 0.281,
+ "binomial_vs_random_rate_one_sided_p": 2.019066384069252e-19,
+ "sign_test": {
+  "array_above_its_own_random": 58,
+  "below": 27,
+  "equal": 65,
+  "two_sided_p": 0.001016220951347889
+ },
+ "sign_flip": {
+  "draws": 10000,
+  "seed": 242,
+  "reached_observed": 0,
+  "largest_abs_mean": 0.151
+ },
+ "contigs_where_random_can_hit": {
+  "arrays": 82,
+  "after_trna": 55,
+  "share": 0.6707,
+  "random_share": 0.1933
+ }
+}
