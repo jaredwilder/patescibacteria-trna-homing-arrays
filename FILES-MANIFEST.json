@@ -52,6 +52,14 @@
   "sha256": "810aaebb1c4c6955851aa4f9fc6d5940c05a82272d1dc176683c5d2973424eaf"
  },
  {
+  "path": "frozen/signed/loop_084f44b489678344-request.json",
+  "sha256": "2d552714274362ecd21494a8cbdf027da392ff3599dc9400dde0bd23e647b91e"
+ },
+ {
+  "path": "frozen/signed/loop_084f44b489678344.json",
+  "sha256": "f75fdff67caff2f3eaa417268b9b6dbb024c2a8324762b24646eac591c7af1b8"
+ },
+ {
   "path": "frozen/signed/loop_1a3eb5a10bb66709.json",
   "sha256": "c6c48102fe6a71bd8ec5d1549606335f61756072b94bbfdb6eda8cf0e8e62dee"
  },
