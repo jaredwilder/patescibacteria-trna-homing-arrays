@@ -101,8 +101,8 @@ and Python 3.
 
 ## Files
 
-- `frozen/signed/` - every server receipt: three runs (supported, below floor, control refusal), the contract and 16
-  genome fetches with per-batch manifests' sha256.
+- `frozen/signed/` - every server receipt: three runs (supported, below floor, control refusal), and the contract.
+- `DATA-SOURCES.tsv` - the genome downloads, with the sha256 of each batch's manifest.
 - `frozen/contracts/` - the protocols and eligibility reviews the server installed.
 - `frozen/case-counts/` - the per-array case tables collapsed to counts of each (baseline, followup) pair; each names
   the sha256 of its full table, which the signed protocol pins.
